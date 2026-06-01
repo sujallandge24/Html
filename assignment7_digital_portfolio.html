@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assignment 7 - Digital Portfolio Website</title>
+    <style>
+        /* Simple navigation bar styling */
+        .navbar {
+            background-color: lightblue;
+            padding: 10px;
+            overflow: hidden;
+            border-bottom: 2px solid pink;
+        }
+        .navbar a {
+            float: left;
+            padding: 10px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+        .navbar a:hover {
+            background-color: pink;
+        }
+
+        /* Content area */
+        .content {
+            padding: 20px;
+            font-family: Arial;
+            padding-bottom: 60px; /* Space for footer */
+        }
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        .box {
+            border: 1px solid rgb(142, 126, 247);
+            padding: 15px;
+            margin-top: 15px;
+            background-color: #fff;
+        }
+        h1 { color: #b83b19; }
+        .details { line-height: 1.8; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="content">
+        <div id="home">
+            <!-- User Information -->
+            <h1>SUJAL LANDGE</h1>
+            <p><b>College:</b> MIT Academy of Engineering (MIT AOE)</p>
+            <p><b>Branch:</b> Computer Engineering(Software Engineering)</p>
+        </div>
+
+        <div id="about" class="box">
+            <h2>About Section</h2>
+            <div class="details">
+                <p>Hello! I am <b>SUJAL LANDGE</b>, a first-year student pursuing my degree in <b>Computer Engineering</b> at <b>MIT AOE</b>.</p>
+                <p>This layout uses internal CSS to create a navigation bar and a structured content area for my academic assignments.</p>
+            </div>
+        </div>
+
+        <div id="skills" class="box">
+            <h2>My Technical Skills</h2>
+            <p>I have learned the following things in my first year:</p>
+            <ul>
+                <li>HTML Structure</li>
+                <li>CSS Styling Properties</li>
+                <li>Logic Building in Python</li>
+                <li>C language</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>Copyright &copy; 2024 - SUJAL LANDGE | MIT AOE</p>
+    </div>
+
+</body>
+</html>
